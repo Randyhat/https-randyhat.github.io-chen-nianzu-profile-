@@ -95,6 +95,32 @@
         margin: 15px 0;
       }
 
+      /* 我的作品證書展示區 */
+      .work-card {
+        background: #edf6fc;
+        padding: 20px;
+        border-radius: 12px;
+        margin: 15px 0;
+        text-align: center;
+      }
+
+      .work-card img {
+        width: 100%;
+        max-width: 650px;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 3px 15px #00000020;
+      }
+
+      .work-card h3 {
+        color: #176b9c;
+        margin-top: 20px;
+      }
+
+      .work-card p {
+        line-height: 1.8;
+      }
+
       footer {
         background: #14243e;
         color: white;
@@ -116,6 +142,10 @@
         section {
           margin: 18px;
           padding: 22px;
+        }
+
+        .work-card {
+          padding: 15px;
         }
       }
     </style>
@@ -155,6 +185,7 @@
 
     <section id="skills">
       <h2>二、興趣與專長 Skills</h2>
+
       <div class="card">
         <h3>無障礙建築專業</h3>
         <p>具備無障礙建築設備設施的規劃及勘檢經驗，並持有相關證書。</p>
@@ -181,6 +212,7 @@
 
     <section id="education">
       <h2>三、學習歷程 Education</h2>
+
       <div class="card">
         <h3>目前就讀</h3>
         <p>空中大學 AI 系一年級</p>
@@ -201,12 +233,27 @@
       </div>
     </section>
 
+    <!-- 四、我的作品 My Works -->
     <section id="works">
       <h2>四、我的作品 My Works</h2>
+
       <div class="card">
         <h3>無障礙建築設備設施勘檢證書</h3>
         <p>具備無障礙建築設備設施規劃與勘檢相關專業證明。</p>
-        <p>未來可在此展示證書照片及相關作品。</p>
+      </div>
+
+      <!-- 證書照片展示 -->
+      <div class="work-card">
+        <img
+          src="certificate.jpg"
+          alt="建築物設置無障礙設施設備勘檢人員培訓結業證書"
+        />
+
+        <h3>建築物設置無障礙設施設備勘檢人員培訓結業證書</h3>
+
+        <p>
+          參與無障礙設施設備勘檢人員培訓， 完成相關專業課程，取得培訓結業證書。
+        </p>
       </div>
     </section>
 
