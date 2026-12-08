@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>陳念祖｜個人網站</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Microsoft JhengHei", sans-serif;
+        background: #f2f5fa;
+        color: #26354a;
+      }
+
+      header {
+        background: #14243e;
+        color: white;
+        padding: 25px 10%;
+        text-align: center;
+      }
+
+      nav {
+        background: #203958;
+        padding: 15px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 12px;
+        font-size: 16px;
+      }
+
+      nav a:hover {
+        color: #70d6ff;
+      }
+
+      .hero {
+        background: linear-gradient(135deg, #14243e, #2876a8);
+        color: white;
+        text-align: center;
+        padding: 90px 20px;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+      }
+
+      .hero p {
+        font-size: 20px;
+      }
+
+      .hero button {
+        padding: 12px 28px;
+        border: none;
+        border-radius: 25px;
+        background: #70d6ff;
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      section {
+        max-width: 1000px;
+        margin: 35px auto;
+        padding: 35px;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 3px 15px #00000010;
+      }
+
+      h2 {
+        color: #176b9c;
+        border-bottom: 3px solid #70d6ff;
+        padding-bottom: 12px;
+      }
+
+      li {
+        line-height: 2;
+      }
+
+      .card {
+        background: #edf6fc;
+        padding: 20px;
+        border-radius: 12px;
+        margin: 15px 0;
+      }
+
+      footer {
+        background: #14243e;
+        color: white;
+        text-align: center;
+        padding: 25px;
+      }
+
+      @media (max-width: 600px) {
+        nav a {
+          display: inline-block;
+          margin: 7px;
+          font-size: 14px;
+        }
+
+        .hero h1 {
+          font-size: 30px;
+        }
+
+        section {
+          margin: 18px;
+          padding: 22px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>陳念祖的個人網站</h1>
+      <p>台灣大學 AI 系一年級</p>
+      <p>學號：110126766</p>
+    </header>
+
+    <nav>
+      <a href="#home">首頁</a>
+      <a href="#about">關於我</a>
+      <a href="#skills">興趣與專長</a>
+      <a href="#education">學習歷程</a>
+      <a href="#works">我的作品</a>
+      <a href="#contact">聯絡資訊</a>
+    </nav>
+
+    <div class="hero" id="home">
+      <h1>你好，我是陳念祖</h1>
+      <p>AI 人工智慧 × 網頁設計 × 無障礙建築</p>
+      <p>持續學習，創造更多可能！</p>
+      <button onclick="showMessage()">認識更多</button>
+    </div>
+
+    <section id="about">
+      <h2>一、關於我 About Me</h2>
+      <div class="card">
+        <p>大家好，我是陳念祖。</p>
+        <p>目前就讀台灣大學 AI 系一年級。</p>
+        <p>我的興趣是打籃球，喜歡透過運動挑戰自己。</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>二、興趣與專長 Skills</h2>
+      <div class="card">
+        <h3>無障礙建築專業</h3>
+        <p>具備無障礙建築設備設施的規劃及勘檢經驗，並持有相關證書。</p>
+      </div>
+
+      <div class="card">
+        <h3>目前學習項目</h3>
+        <ul>
+          <li>HTML 網頁設計</li>
+          <li>CSS 網頁美化與排版</li>
+          <li>JavaScript 程式設計</li>
+          <li>VS Code 網頁開發工具</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>未來目標</h3>
+        <p>
+          希望將來成為 AI
+          工程老師，先從學習網頁設計開始，逐步累積程式設計與人工智慧的專業能力。
+        </p>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>三、學習歷程 Education</h2>
+      <div class="card">
+        <h3>目前就讀</h3>
+        <p>空中大學 AI 系一年級</p>
+      </div>
+
+      <div class="card">
+        <h3>過去學習經歷</h3>
+        <ul>
+          <li>基隆海洋大學航管所</li>
+          <li>台北海洋科技大學食科所</li>
+          <li>曾學習大數據管理</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>目前進修</h3>
+        <p>HTML、CSS、JavaScript 及 VS Code 網頁製作。</p>
+      </div>
+    </section>
+
+    <section id="works">
+      <h2>四、我的作品 My Works</h2>
+      <div class="card">
+        <h3>無障礙建築設備設施勘檢證書</h3>
+        <p>具備無障礙建築設備設施規劃與勘檢相關專業證明。</p>
+        <p>未來可在此展示證書照片及相關作品。</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>五、聯絡資訊 Contact</h2>
+      <div class="card">
+        <p>Email：randy.sdata@gmail.com</p>
+        <p>電話：0965511955</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 陳念祖 個人網站</p>
+      <p>持續學習 AI，邁向未來！</p>
+    </footer>
+
+    <script>
+      function showMessage() {
+        alert("歡迎來到陳念祖的個人網站！");
+      }
+    </script>
+  </body>
+</html>
